@@ -1,0 +1,149 @@
+
+%------------------------------------
+% Matthew A. Turner (maturner01@gmail.com) edited this template (11/2022) graciously provided by ...
+%
+% Dario Taraborelli
+% Typesetting your academic CV in LaTeX
+%
+% URL: http://nitens.org/taraborelli/cvtex
+% DISCLAIMER: This template is provided for free and without any guarantee 
+% that it will correctly compile on your system if you have a non-standard  
+% configuration.
+% Some rights reserved: http://creativecommons.org/licenses/by-sa/3.0/
+%------------------------------------
+
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+
+\documentclass[11pt, letterpaper]{article}
+\usepackage{fontspec} 
+\usepackage{marvosym}
+\usepackage{relsize}
+% DOCUMENT LAYOUT
+\usepackage{geometry} 
+\geometry{letterpaper, textwidth=5.5in, textheight=8.5in, marginparsep=7pt, marginparwidth=.6in}
+\setlength\parindent{0in}
+
+\pagenumbering{gobble}
+\hyphenation{ChatGPT}
+
+\renewcommand{\thesubsection}{\arabic{subsection}.}
+% FONTS
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{xunicode}
+\usepackage{xltxtra}
+\defaultfontfeatures{Mapping=tex-text}
+% \setromanfont[Ligatures={Common}, Numbers={OldStyle}, Variant=01]{PT Sans}
+\setromanfont{Source Sans 3}
+
+% ---- CUSTOM COMMANDS
+% \chardef\&="E050
+\newcommand{\html}[1]{\href{#1}{\scriptsize\textsc{[html]}}}
+\newcommand{\pdf}[1]{\href{#1}{\scriptsize\textsc{[pdf]}}}
+\newcommand{\doi}[1]{\href{#1}{\scriptsize\textsc{[doi]}}}
+\newcommand{\lurl}[1]{\href{#1}{\scriptsize\textsc{[link]}}}
+
+\newcommand{\monitorsymbol}{\raisebox{-2pt}{\includegraphics[height=10.5pt]{monitor}}}
+
+\usepackage[document]{ragged2e}
+\usepackage[dvipsnames]{xcolor}
+% ---- MARGIN YEARS
+\usepackage{marginnote}
+\newcommand{\amper{}}{\chardef\amper="E0BD }
+\newcommand{\years}[1]{\marginnote{\raggedleft \relscale{0.7} \ #1}}
+\renewcommand*{\raggedleftmarginnote}{}
+\setlength{\marginparsep}{7pt}
+\reversemarginpar
+
+\usepackage[normalem]{ulem} 
+% HEADINGS
+% \usepackage{sectsty} 
+% \sectionfont{\mdseries\upshape\Large}
+% \subsectionfont{\mdseries\scshape\large} 
+% \subsubsectionfont{\mdseries\upshape\large} 
+
+% --- Resume polish settings ---
+\usepackage[none]{hyphenat}     % disable hyphenation globally
+\widowpenalty=10000             % no widows (last line of paragraph with one word)
+\clubpenalty=10000              % no orphans (first line of paragraph alone at bottom)
+\linespread{0.97}               % slightly tighter line spacing for a sharper look
+
+% Section headers in small caps, slightly larger
+% \usepackage{sectsty}
+% \sectionfont{\scshape\large}
+
+% Tip: use ~ manually in text to prevent line breaks in key phrases
+% Example: Stanford~University, Cognitive~Science~Society
+
+
+% PDF SETUP
+% ---- FILL IN HERE THE DOC TITLE AND AUTHOR
+\usepackage[%dvipdfm, 
+bookmarks, colorlinks, breaklinks, 
+% ---- FILL IN HERE THE TITLE AND AUTHOR
+	pdftitle={Matthew A. Turner - Vita},
+	pdfauthor={Matthew A. Turner, PhD},
+	pdfproducer={https://mt.digital}
+]{hyperref}  
+\hypersetup{linkcolor=blue,citecolor=blue,filecolor=black,urlcolor=MidnightBlue} 
+
+% DOCUMENT
+\begin{document}
+
+\begin{center}
+{\Large Matt Turner}\\
+{\small \textit{Researcher combining AI and social modeling for large-scale sustainable behavior change.}}\\[0.75em]
+
+\href{mailto:matt@mat.phd}{matt@mat.phd} \quad
+\href{https://mt.digital}{mt.digital} \quad
+\href{https://github.com/mt-digital}{github.com/mt-digital} \quad
++1 585 350 8649
+\end{center}
+
+
+
+% \hrule
+% \setlength{\parskip}{0.5em}  % add this near your preamble to tighten vertical spacing
+\setlength{\parskip}{0.6em}  % add this near your preamble to tighten vertical spacing
+\vspace{0.6em}
+
+\subsection*{Experience}
+
+\textbf{Lecturer}, Stanford University \hfill 2024--Present\\
+Designed and taught two new courses in \textit{Social Science for Sustainability}, using ChatGPT to accelerate development and build an R modeling library within the \textit{tidyverse}. Produced extensive course materials published freely online and began drafting a book to extend this work. Students created research software and articles on climate action, pandemic preparedness, and gender equality.  
+
+\vspace{0.5em}
+
+\textbf{Postdoctoral Researcher}, Stanford University \hfill 2021--2024\\
+Directed a Stanford Medicine–funded project on disease transmission in Indigenous communities in Brazil. Modeled learning strategies and developed evaluation methods for sustainability interventions. Published research recognized with the 2023 Cognitive Science Society Diversity \& Social Inequality Award.  
+
+\vspace{0.5em}
+
+\textbf{Research Software Developer II}, University of Idaho \hfill 2014--2016\\
+Led development of an integrated hydrological data toolkit used for forecasting and analysis. Wrapped legacy C and Fortran models with Python APIs to modernize access and workflows. Delivered a web interface that supported both researchers and students.  
+
+\vspace{0.5em}
+
+\textbf{Data Engineer}, EMSI \hfill 2012--2014\\
+Designed large-scale labor market forecasts on HPC clusters at zip-code resolution. Migrated pipelines from PHP to D to improve scalability and efficiency. Supported nationwide economic and workforce analyses with automated SQL-based data systems.  
+
+
+\vspace{2.3em}
+
+\subsection*{Education}
+
+\textbf{Ph.D.}, Cognitive and Information Sciences, University of California, Merced \hfill 2021\\
+\textit{Dissertation on social, cognitive, and linguistic factors in large-scale opinion change}
+
+\vspace{0.25em}
+
+\textbf{M.S.}, Applied Physics, Rice University \hfill 2012\\
+\textit{Thesis on experimental and numerical methods for novel compressive imaging systems}  
+
+\vspace{0.25em}
+
+\textbf{B.S.}, Mathematics \& Physics, Syracuse University \hfill 2008
+
+
+\end{document}
+
